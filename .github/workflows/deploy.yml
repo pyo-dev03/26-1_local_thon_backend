@@ -1,8 +1,8 @@
 name: Deploy Backend to EC2
 
+# 대회 때 쓴 EC2는 종료했다. 다시 배포할 때만 직접 실행한다.
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   deploy:
